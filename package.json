@@ -1,0 +1,9 @@
+{
+  "name": "propac-industrial-website",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Site vitrine PROPAC - construction industrielle et solutions EPC",
+  "scripts": {
+    "start": "python -m http.server 8000"
+  }
+}
